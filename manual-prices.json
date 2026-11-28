@@ -200,6 +200,8 @@
   "pancit_canton": {"price": 55, "per": "pack", "item": "Canton egg noodles"},
   "palabok_mix": {"price": 25, "per": "pack", "item": "Palabok sauce mix"},
   "kamias": {"price": 25, "per": "pack", "item": "Kamias (bilimbi)"},
-  "papait": {"price": 20, "per": "pack", "item": "Beef bile"}
+  "papait": {"price": 20, "per": "pack", "item": "Beef bile"},
+  "buko": {"price": 55, "per": "pc", "item": "Young coconut (whole)"},
+  "kidney_beans": {"price": 75, "per": "can", "item": "Red kidney beans, canned"}
  }
 }

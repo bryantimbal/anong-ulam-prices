@@ -665,6 +665,19 @@
    ]
   },
   {
+   "id": "buko",
+   "name": "Buko (buo)",
+   "english": "Young coconut",
+   "section": "produce",
+   "unit": "pc",
+   "price": 55,
+   "aliases": [
+    "buko",
+    "young coconut",
+    "sabaw ng buko"
+   ]
+  },
+  {
    "id": "grated_coconut",
    "name": "Kinayod na niyog (250 g)",
    "english": "Grated coconut",
@@ -2817,6 +2830,19 @@
    "aliases": [
     "garbanzos",
     "chickpeas"
+   ]
+  },
+  {
+   "id": "kidney_beans",
+   "name": "Red kidney beans (de-lata)",
+   "english": "Red kidney beans",
+   "section": "pantry",
+   "unit": "can",
+   "price": 75,
+   "aliases": [
+    "kidney beans",
+    "red beans",
+    "pulang beans"
    ]
   },
   {
