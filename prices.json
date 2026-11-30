@@ -1,8 +1,8 @@
 {
- "updated": "Nov 29, 2026",
+ "updated": "Nov 30, 2026",
  "source": "DA Price Monitoring (NCR)",
  "currency": "PHP",
- "report": "https://www.da.gov.ph/wp-content/uploads/2026/11/November-29-2026-DPI-AFC.pdf",
+ "report": "https://www.da.gov.ph/wp-content/uploads/2026/11/November-30-2026-DPI-AFC.pdf",
  "manual": [],
  "items": [
   {
@@ -11,7 +11,7 @@
    "english": "Chicken",
    "section": "meat",
    "unit": "kg",
-   "price": 199
+   "price": 204
   },
   {
    "id": "chicken_breast",
@@ -19,7 +19,7 @@
    "english": "Chicken breast",
    "section": "meat",
    "unit": "kg",
-   "price": 213
+   "price": 219
   },
   {
    "id": "chicken_wings",
@@ -27,7 +27,7 @@
    "english": "Chicken wings",
    "section": "meat",
    "unit": "kg",
-   "price": 217
+   "price": 224
   },
   {
    "id": "chicken_liver",
@@ -43,7 +43,7 @@
    "english": "Chicken gizzard",
    "section": "meat",
    "unit": "kg",
-   "price": 202
+   "price": 195
   },
   {
    "id": "pork_kasim",
@@ -51,7 +51,7 @@
    "english": "Pork shoulder",
    "section": "meat",
    "unit": "kg",
-   "price": 312
+   "price": 321
   },
   {
    "id": "pork_liempo",
@@ -59,7 +59,7 @@
    "english": "Pork belly",
    "section": "meat",
    "unit": "kg",
-   "price": 370
+   "price": 377
   },
   {
    "id": "lechon_belly",
@@ -67,7 +67,7 @@
    "english": "Whole pork belly slab",
    "section": "meat",
    "unit": "kg",
-   "price": 370
+   "price": 377
   },
   {
    "id": "pork_ribs",
@@ -75,7 +75,7 @@
    "english": "Pork spareribs",
    "section": "meat",
    "unit": "kg",
-   "price": 302
+   "price": 309
   },
   {
    "id": "pork_chop",
@@ -83,7 +83,7 @@
    "english": "Pork chop",
    "section": "meat",
    "unit": "kg",
-   "price": 312
+   "price": 321
   },
   {
    "id": "pork_pata",
@@ -91,7 +91,7 @@
    "english": "Pork hock",
    "section": "meat",
    "unit": "kg",
-   "price": 284
+   "price": 293
   },
   {
    "id": "pork_liver",
@@ -99,7 +99,7 @@
    "english": "Pork liver",
    "section": "meat",
    "unit": "kg",
-   "price": 254
+   "price": 259
   },
   {
    "id": "pork_maskara",
@@ -107,7 +107,7 @@
    "english": "Pork face and ears",
    "section": "meat",
    "unit": "kg",
-   "price": 265
+   "price": 268
   },
   {
    "id": "pork_innards",
@@ -115,7 +115,7 @@
    "english": "Pork innards",
    "section": "meat",
    "unit": "kg",
-   "price": 170
+   "price": 186
   },
   {
    "id": "pork_baga",
@@ -123,7 +123,7 @@
    "english": "Pork lungs and heart",
    "section": "meat",
    "unit": "kg",
-   "price": 179
+   "price": 194
   },
   {
    "id": "beef_sirloin",
@@ -131,7 +131,7 @@
    "english": "Beef sirloin",
    "section": "meat",
    "unit": "kg",
-   "price": 512
+   "price": 506
   },
   {
    "id": "beef_brisket",
@@ -139,7 +139,7 @@
    "english": "Beef brisket",
    "section": "meat",
    "unit": "kg",
-   "price": 453
+   "price": 451
   },
   {
    "id": "beef_ribs",
@@ -155,7 +155,7 @@
    "english": "Beef tripe",
    "section": "meat",
    "unit": "kg",
-   "price": 293
+   "price": 291
   },
   {
    "id": "galunggong",
@@ -163,7 +163,7 @@
    "english": "Round scad",
    "section": "seafood",
    "unit": "kg",
-   "price": 307
+   "price": 304
   },
   {
    "id": "bangus",
@@ -171,7 +171,7 @@
    "english": "Milkfish",
    "section": "seafood",
    "unit": "kg",
-   "price": 247
+   "price": 245
   },
   {
    "id": "tilapia",
@@ -179,7 +179,7 @@
    "english": "Tilapia",
    "section": "seafood",
    "unit": "kg",
-   "price": 155
+   "price": 156
   },
   {
    "id": "tuna",
@@ -187,7 +187,7 @@
    "english": "Fresh tuna",
    "section": "seafood",
    "unit": "kg",
-   "price": 299
+   "price": 295
   },
   {
    "id": "pusit",
@@ -195,7 +195,7 @@
    "english": "Squid",
    "section": "seafood",
    "unit": "kg",
-   "price": 490
+   "price": 496
   },
   {
    "id": "shrimp",
@@ -203,7 +203,7 @@
    "english": "Shrimp",
    "section": "seafood",
    "unit": "kg",
-   "price": 482
+   "price": 483
   },
   {
    "id": "tamban",
@@ -211,7 +211,7 @@
    "english": "Sardinella",
    "section": "seafood",
    "unit": "kg",
-   "price": 269
+   "price": 224
   },
   {
    "id": "cream_dory",
@@ -219,7 +219,7 @@
    "english": "Fish fillet (cream dory/basa)",
    "section": "seafood",
    "unit": "kg",
-   "price": 190
+   "price": 172
   },
   {
    "id": "squash",
@@ -227,7 +227,7 @@
    "english": "Squash",
    "section": "produce",
    "unit": "kg",
-   "price": 61
+   "price": 60
   },
   {
    "id": "green_papaya",
@@ -251,7 +251,7 @@
    "english": "Bottle gourd",
    "section": "produce",
    "unit": "pc",
-   "price": 42
+   "price": 39
   },
   {
    "id": "siling_haba",
@@ -275,7 +275,7 @@
    "english": "Bok choy",
    "section": "produce",
    "unit": "bundle",
-   "price": 24
+   "price": 23
   },
   {
    "id": "okra",
@@ -291,7 +291,7 @@
    "english": "String beans",
    "section": "produce",
    "unit": "bundle",
-   "price": 30
+   "price": 31
   },
   {
    "id": "patola",
@@ -299,7 +299,7 @@
    "english": "Sponge gourd",
    "section": "produce",
    "unit": "pc",
-   "price": 29
+   "price": 28
   },
   {
    "id": "tomato",
@@ -323,7 +323,7 @@
    "english": "Carrot",
    "section": "produce",
    "unit": "kg",
-   "price": 140
+   "price": 136
   },
   {
    "id": "broccoli",
@@ -331,7 +331,7 @@
    "english": "Broccoli",
    "section": "produce",
    "unit": "kg",
-   "price": 212
+   "price": 206
   },
   {
    "id": "cauliflower",
@@ -339,7 +339,7 @@
    "english": "Cauliflower",
    "section": "produce",
    "unit": "kg",
-   "price": 196
+   "price": 190
   },
   {
    "id": "sayote",
@@ -363,7 +363,7 @@
    "english": "Green beans",
    "section": "produce",
    "unit": "kg",
-   "price": 110
+   "price": 111
   },
   {
    "id": "lettuce",
@@ -371,7 +371,7 @@
    "english": "Lettuce",
    "section": "produce",
    "unit": "bundle",
-   "price": 38
+   "price": 35
   },
   {
    "id": "radish",
@@ -379,7 +379,7 @@
    "english": "Radish",
    "section": "produce",
    "unit": "pc",
-   "price": 26
+   "price": 25
   },
   {
    "id": "potato",
@@ -387,7 +387,7 @@
    "english": "Potato",
    "section": "produce",
    "unit": "kg",
-   "price": 158
+   "price": 159
   },
   {
    "id": "bell_pepper",
@@ -395,7 +395,7 @@
    "english": "Bell pepper",
    "section": "produce",
    "unit": "pc",
-   "price": 44
+   "price": 41
   },
   {
    "id": "garlic",
@@ -411,7 +411,7 @@
    "english": "Ginger",
    "section": "produce",
    "unit": "pc",
-   "price": 6.0
+   "price": 5.5
   },
   {
    "id": "onion",
@@ -451,7 +451,7 @@
    "english": "Lemon",
    "section": "produce",
    "unit": "pc",
-   "price": 19
+   "price": 21
   },
   {
    "id": "kamote",
@@ -475,7 +475,7 @@
    "english": "Glutinous rice",
    "section": "pantry",
    "unit": "kg",
-   "price": 70
+   "price": 81
   },
   {
    "id": "basmati",
@@ -483,7 +483,7 @@
    "english": "Basmati rice",
    "section": "pantry",
    "unit": "kg",
-   "price": 150
+   "price": 208
   },
   {
    "id": "monggo",
@@ -491,7 +491,7 @@
    "english": "Mung beans",
    "section": "produce",
    "unit": "kg",
-   "price": 145
+   "price": 147
   },
   {
    "id": "egg",
@@ -507,7 +507,7 @@
    "english": "Sugar",
    "section": "pantry",
    "unit": "g",
-   "price": 0.081
+   "price": 0.082
   },
   {
    "id": "brown_sugar",
@@ -515,7 +515,7 @@
    "english": "Brown sugar",
    "section": "pantry",
    "unit": "g",
-   "price": 0.072
+   "price": 0.073
   },
   {
    "id": "salt",
@@ -523,7 +523,7 @@
    "english": "Salt",
    "section": "pantry",
    "unit": "g",
-   "price": 0.042
+   "price": 0.045
   },
   {
    "id": "cooking_oil",
@@ -531,7 +531,7 @@
    "english": "Cooking oil",
    "section": "pantry",
    "unit": "ml",
-   "price": 0.102
+   "price": 0.105
   }
  ]
 }
